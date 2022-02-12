@@ -1,7 +1,7 @@
 ## **Welcome to the mod_harbour.v2 wiki!**
 ---
 ### **Functions Groups:**
-   * [**Output**](https://google.com.ar)
+   * [**Output**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Output)
    * [**Input**](https://google.com.ar)
    * [**Headers**](https://google.com.ar)
    * [**System**](https://google.com.ar)
