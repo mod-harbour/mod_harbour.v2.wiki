@@ -1,5 +1,6 @@
 ## **Welcome to the mod_harbour.v2 wiki!**
 ---
+### [**Installation**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Installation)
 ### **Functions Groups:**
    * [**Output**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Output)
    * [**Input**](https://google.com.ar)
