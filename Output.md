@@ -4,6 +4,7 @@ ap_Echo( [<explist>] )
 ```
 Insert any expresion value in the output buffer.
 
+_Example_
 ```Harbour
 function main()
 
