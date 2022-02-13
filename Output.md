@@ -2,7 +2,7 @@
 ```Harbour
 ap_Echo( [<explist>] )
 ```
-Insert any expresion value in the output buffer with a `<br>` before.
+Insert any expresion value in the output buffer.
 
 #
 #### mh_Write() 
