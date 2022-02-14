@@ -39,10 +39,12 @@ Prepare the header with a mime-type.
 ```Harbour
 ap_Args()
 ```
-Prepare the header with a mime-type.
+Returns the request as a string.
 
-[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/json.prg) |
-[**Demo**](http://mod-harbour.com/samples/json.prg)
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_getpairs.prg) |
+[**Demo**](http://mod-harbour.com/samples/getpairs.prg)
+
+#
 
 
 
