@@ -15,7 +15,14 @@ Returns the request get as a hash.
 [**Demo**](http://mod-harbour.com/samples/mh_getpairs.prg)
 
 #
+#### ap_PostPairs()
+```Harbour
+ap_PostPairs()
+```
+Returns the request post as a hash.
 
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_postpairs.prg) |
+[**Demo**](http://mod-harbour.com/samples/post.prg)
 
 
 #
