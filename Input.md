@@ -24,6 +24,18 @@ Returns the request post as a hash.
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_postpairs.prg) |
 [**Demo**](http://mod-harbour.com/samples/post.prg)
 
+#
+#### ap_ContentType( <cMimeType> )
+```Harbour
+ap_SetContentType( "application/json" )
+```
+Prepare the header with a mime-type.
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/json.prg) |
+[**Demo**](http://mod-harbour.com/samples/json.prg)
+
+
+
 
 #
 AP_BODY					| +
