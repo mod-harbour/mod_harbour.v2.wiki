@@ -25,7 +25,7 @@ Returns the request post as a hash.
 [**Demo**](http://mod-harbour.com/samples/post.prg)
 
 #
-#### ap_ContentType( <cMimeType> )
+#### ap_ContentType( cMimeType )
 ```Harbour
 ap_SetContentType( "application/json" )
 ```
@@ -42,7 +42,7 @@ ap_Args()
 Returns the request as a string.
 
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_getpairs.prg) |
-[**Demo**](http://mod-harbour.com/samples/getpairs.prg)
+[**Demo**](http://mod-harbour.com/samples/mh_getpairs.prg)
 
 #
 
