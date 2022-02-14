@@ -4,7 +4,7 @@ ap_Echo( [<explist>] )
 ```
 Insert any expresion value in the output buffer.
 
-[**Code Example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/ap_echo.prg)
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/ap_echo.prg)
 
 [**Demo**](http://mod-harbour.com/samples/ap_echo.prg)
 
