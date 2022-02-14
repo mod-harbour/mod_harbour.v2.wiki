@@ -44,19 +44,3 @@ Returns the request as a string.
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_getpairs.prg) |
 [**Demo**](http://mod-harbour.com/samples/mh_getpairs.prg)
 
-#
-
-
-
-
-
-#
-AP_BODY					| +
-AP_GETBODY              | - should not be used
-AP_POSTPAIRS            | +
-AP_GETPAIRS             | +
-MH_WRITE                | - 
-AP_SETCONTENTTYPE       | +
-AP_ARGS                 | +
-AP_ARGS_TO_TABLE        | ? pending to try
-AP_PARSE_FROM_DATA      | ?
