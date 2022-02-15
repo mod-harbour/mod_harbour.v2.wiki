@@ -22,7 +22,7 @@ Returns the file name that is running as a string.
 
 #### ap_Method()
 ```Harbour
-ap_Method() - cMethod
+ap_Method() ➜ cMethod
 ```
 Returns the method name from request: GET, POST, PUT, DELETE,...
 
