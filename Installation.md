@@ -22,7 +22,7 @@ LoadModule mod_harbourV2_module modules/mod_harbour.v2.so
 MH_LIBRARY c:\\xampp\htdocs\\libmhapache.dll
 MH_NVMS 10
 ```
->We will place libmhapache.dll in the apache htdocs folder. In this example it is placed in a xampp htdocs folder.
+We will place libmhapache.dll in the apache htdocs folder. In this example it is placed in a xampp htdocs folder.
 
 * Linux 
 ```php
