@@ -1,13 +1,13 @@
 #### ap_Body()
 ```Harbour
-ap_Body()
+ap_Body() ➜ cBody
 ```
 Returns the request body as a string.
 
 #
 #### ap_GetPairs()
 ```Harbour
-ap_GetPairs()
+ap_GetPairs() ➜ hGetPairs
 ```
 Returns the request get as a hash.
 
@@ -17,7 +17,7 @@ Returns the request get as a hash.
 #
 #### ap_PostPairs()
 ```Harbour
-ap_PostPairs()
+ap_PostPairs() ➜ hPostPairs
 ```
 Returns the request post as a hash.
 
@@ -37,7 +37,7 @@ Prepare the header with a mime-type.
 #
 #### ap_Args()
 ```Harbour
-ap_Args()
+ap_Args() ➜ cArgs
 ```
 Returns the request as a string.
 
