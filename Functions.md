@@ -1,8 +1,8 @@
 #### Functions by group
 
    * [**Output**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Output)
-   * [**Input**](https://google.com.ar)
-   * [**Headers**](https://google.com.ar)
+   * [**Input**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Input)
+   * [**Headers**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Headers)
    * [**System**](https://google.com.ar)
    * [**Cookies**](https://google.com.ar)
    * [**Others**](https://google.com.ar)
