@@ -1,7 +1,11 @@
 #### Where can i download the binaries ?
 
-* You can download the binaries from... 
+* You can download the mod_harbour.v2 binaries from... 
+https://github.com/mod-harbour/mod_harbour.v2/actions
 
+* You can download harbour binaries/dependencies to build mod_harbour.v2 from...
+https://github.com/diegofazio/harbour_binaries/tree/master/Linux -> Linux
+https://github.com/diegofazio/harbour_binaries/tree/master/Windows -> Windows( check hbssl contrib [fix](https://github.com/mod-harbour/mod_harbour.v2/blob/b1c4b6a3ca77de71ff2b1596a591118527a06abd/.github/workflows/mod_harbour.v2.1_win64.yml#L21) )
 
 #### Apache configuration
 
