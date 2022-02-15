@@ -11,7 +11,7 @@ Returns the file name that is running as a string.
 
 #### ap_GetEnv( cNameVar )
 ```Harbour
-ap_GetEnv( "SCRIPT_FILENAME" ) cGetEnv
+ap_GetEnv( "SCRIPT_FILENAME" ) ➜ cGetEnv
 ```
 Returns the file name that is running as a string.
 
