@@ -1,6 +1,6 @@
 #### ap_FileName()
 ```Harbour
-ap_Filename()
+ap_Filename() ➜ cFileName
 ```
 Returns the file name that is running as a string.
 
@@ -11,7 +11,7 @@ Returns the file name that is running as a string.
 
 #### ap_GetEnv( cNameVar )
 ```Harbour
-ap_GetEnv( "SCRIPT_FILENAME" )
+ap_GetEnv( "SCRIPT_FILENAME" ) cGetEnv
 ```
 Returns the file name that is running as a string.
 
@@ -22,7 +22,7 @@ Returns the file name that is running as a string.
 
 #### ap_Method()
 ```Harbour
-ap_Method()
+ap_Method() - cMethod
 ```
 Returns the method name from request: GET, POST, PUT, DELETE,...
 
