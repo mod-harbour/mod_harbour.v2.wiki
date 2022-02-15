@@ -1,6 +1,6 @@
 #### ap_HeadersIn()
 ```Harbour
-ap_HeadersIn()
+ap_HeadersIn() ➜ hHeadersIn
 ```
 Returns the in headers pairs as a hash.
 
@@ -10,7 +10,7 @@ Returns the in headers pairs as a hash.
 
 #### ap_HeadersOut()
 ```Harbour
-ap_HeadersOut()
+ap_HeadersOut() ➜ hHeadersOut
 ```
 Returns the out headers pairs as a hash.
 
