@@ -15,7 +15,7 @@ lHttps ➜ Not yet
 lOnlyHttp ➜ Not yet
 
 ```Harbour
-mh_SetCookie( 'MyCookieName', 'This cookie was created at ' + Time() +'. In this example it only lives 60 seconds...', 60 )
+mh_SetCookie( 'MyCookieName', 'This cookie was created at ' + Time() +'. Only lives 60 seconds...', 60 )
 ```
 Server create and send cookie to navigator.
 
@@ -23,3 +23,12 @@ Server create and send cookie to navigator.
 [**Demo**](http://mod-harbour.com/samples/mh_setcookie.prg)
 
 #
+#### mh_GetCookies()
+
+```Harbour
+mh_GetCookies() ➜ hCookies   
+```
+Returns the cookies as a hash.
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_getcookie.prg) |
+[**Demo**](http://mod-harbour.com/samples/mh_setcookie.prg)
