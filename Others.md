@@ -36,8 +36,8 @@ mh_ObjToChar( o ) ➜ cObject
 ```
 Return object as string.
 
-[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/misc.prg) |
-[**Demo**](http://mod-harbour.com/samples/misc.prg)
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/values.prg) |
+[**Demo**](http://mod-harbour.com/samples/values.prg)
 
 #
 #### mh_ValToChar()
@@ -46,8 +46,8 @@ mh_ValToChar( uValue ) ➜ cValue
 ```
 Return any value as string.
 
-[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/misc.prg) |
-[**Demo**](http://mod-harbour.com/samples/misc.prg)
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/values.prg) |
+[**Demo**](http://mod-harbour.com/samples/values.prg)
 
 #
 #### mh_ModBuildDate()
@@ -70,12 +70,30 @@ Return mod name as string.
 [**Demo**](http://mod-harbour.com/samples/misc.prg)
 
 #
-MH_PATHURL              | +
-MH_PATHBASE             | +
-MH_INCLUDE              | -  
-MH_OBJTOCHAR			| +
-MH_VALTOCHAR            | +
-MH_MODBUILDDATE         | +
-MH_MODNAME              | +
-MH_MODVERSION           | +
-MH_LOADFILE             | +
+#### mh_ModVersion()
+```Harbour
+mh_ModVersion() ➜ cModVersion
+```
+Return mod version as string.
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/misc.prg) |
+[**Demo**](http://mod-harbour.com/samples/misc.prg)
+
+#
+#### mh_LoadFile()
+```Harbour
+mh_LoadFile( cFile ) 
+```
+Load file to source code. Only load one time the same file, avoiding redefinitions. Files are relative to prg path
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/loadfile.prg) |
+[**Demo**](http://mod-harbour.com/samples/loadfile.prg)
+
+#
+#### mh_Include()
+```Harbour
+mh_Include( cFile ) 
+```
+Similar to mh_LoadFile(), but files are relative to htdocs path
+
+#
