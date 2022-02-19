@@ -18,8 +18,6 @@ Sessions are used in many languages and allow variables to be temporarily stored
 #### mh_Session()
 mh_Session( cKey, uValue )
 
-Setter/Getter 
-
 cKey ➜ Parameter name
 uValue ➜ Optional parameter. If you specify this parameter it will store its value in the cKey variable. If nothing is specified, it will retrieve the value of cKey
 
@@ -28,7 +26,21 @@ mh_Session( 'name', 'Marian Fletcher')
 ```
 It's the typical setter/getter function that will allow us to manage the variables in each session
 
-[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/session.prg) |
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/session_read.prg) |
+[**Demo**](http://mod-harbour.com/samples/session.prg)
+
+#
+#### mh_SessionEnd()
+mh_SessionEnd( cNamespace )
+
+cNamespace➜ Optional parameter
+
+```Harbour
+mh_SessionEnd()
+```
+Very important function to execute when we no longer need to handle our session variables. This function deletes all its content from the server and it can no longer be accessed. In the case of not closing the session, it will be automatically destroyed by the mod's internal collector when it expires.
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/session_end.prg) |
 [**Demo**](http://mod-harbour.com/samples/session.prg)
 
 #
