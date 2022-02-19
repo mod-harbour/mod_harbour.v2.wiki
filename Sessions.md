@@ -15,3 +15,20 @@ Sessions are used in many languages and allow variables to be temporarily stored
 [**Demo**](http://mod-harbour.com/samples/session.prg)
 
 #
+#### mh_Session()
+mh_Session( cKey, uValue )
+
+Setter/Getter 
+
+cKey ➜ Parameter name
+uValue ➜ Optional parameter. If you specify this parameter it will store its value in the cKey variable. If nothing is specified, it will retrieve the value of cKey
+
+```Harbour
+mh_Session( 'name', 'Marian Fletcher')
+```
+It's the typical setter/getter function that will allow us to manage the variables in each session
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/session.prg) |
+[**Demo**](http://mod-harbour.com/samples/session.prg)
+
+#
