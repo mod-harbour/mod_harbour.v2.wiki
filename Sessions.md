@@ -19,6 +19,7 @@ Sessions are used in many languages and allow variables to be temporarily stored
 mh_Session( cKey, uValue )
 
 cKey ➜ Parameter name
+
 uValue ➜ Optional parameter. If you specify this parameter it will store its value in the cKey variable. If nothing is specified, it will retrieve the value of cKey
 
 ```Harbour
