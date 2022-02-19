@@ -11,7 +11,7 @@
    * [**HRBs**](https://google.com.ar)
    * [**Persistence**](https://google.com.ar)
    * [**Prepro**](https://google.com.ar)
-   * [**Sessions**](https://google.com.ar)
+   * [**Sessions**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Sessions)
    * [**Code/Decode**](https://google.com.ar)
    * [**Trace/Debug**](https://google.com.ar)
 
