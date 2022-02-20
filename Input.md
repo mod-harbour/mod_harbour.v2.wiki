@@ -25,9 +25,9 @@ Returns the request post as a hash.
 [**Demo**](http://mod-harbour.com/samples/post.prg)
 
 #
-#### ap_ContentType()
+#### ap_SetContentType()
 
-ap_ContenType( cMimeType )
+ap_SetContenType( cMimeType )
 ```Harbour
 ap_SetContentType( "application/json" )
 ```
