@@ -7,7 +7,7 @@
    * [**Cookies**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Cookies)
    * [**Others**](https://google.com.ar)
    * [**Mutex**](https://google.com.ar)
-   * [**Error**](https://google.com.ar)
+   * [**Error**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Error)
    * [**HRBs**](https://google.com.ar)
    * [**Persistence**](https://google.com.ar)
    * [**Prepro**](https://google.com.ar)
