@@ -12,3 +12,29 @@ We have to execute this function inside the macro tags {% ... %} . This makes th
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/pluggin.prg) |
 [**Demo**](http://mod-harbour.com/samples/pluggin.prg)
 #
+
+#### mh_Execute()
+
+mh_Execute( cCode, ... )
+
+```Harbour  
+mh_Execute( cCode ) ➜ uRet
+```
+Execute prg code on the fly. you can pass parameters
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/mh_execute.prg) |
+[**Demo**](http://mod-harbour.com/samples/mh_execute.prg)
+#
+
+
+
+
+MH_EXECUTE              | +
+MH_EXECUTEHRB           | +
+MH_COMPILE              | +
+MH_INLINEPRG            | +
+MH_REPLACEBLOCKS        | +
+MH_ISFUN                | +
+MH_PHPPREPRO            | +
+MH_PHPCODEPOST          | +
+MH_PHPFILEPOST    
