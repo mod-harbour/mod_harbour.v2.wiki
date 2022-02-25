@@ -1,4 +1,3 @@
-#
 #### mh_View()
 
 mh_View( cFile, ... )
@@ -10,5 +9,30 @@ Load contents file, and we can send parameters which will be replaced if they ar
 
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/view.prg) |
 [**Demo**](http://mod-harbour.com/samples/view.prg)
+
+#
+#### mh_Css()
+
+mh_Css( cFile )
+
+```Harbourmh_Css( 'myfile.css'' ) ➜ cContent 
+```
+Returns it inside <style></style> tags
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/view_css.prg) |
+[**Demo**](http://mod-harbour.com/samples/view_css.prg)
+
+#
+#### mh_Js()
+
+mh_Js( cFile )
+
+```Harbour
+mh_Js( 'myfile.js' ) ➜ cContent 
+```
+Returns it inside <script></script> tags
+
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/view_js.prg) |
+[**Demo**](http://mod-harbour.com/samples/view_js.prg)
 
 #
