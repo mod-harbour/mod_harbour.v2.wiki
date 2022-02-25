@@ -9,7 +9,12 @@ https://github.com/mod-harbour/mod_harbour.v2/actions
 
 #### Apache configuration
 
-Add these lines at the bottom of httpd.conf
+Add these lines at the bottom of /etc/apache2/mods-enabled/**mpm_event.conf** 
+```php
+StartServers 1
+```
+
+Add these lines at the bottom of **httpd.conf**
 ```php
 <FilesMatch "\.(prg|hrb)$">
     SetHandler harbour
