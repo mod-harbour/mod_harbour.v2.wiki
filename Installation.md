@@ -9,11 +9,6 @@ https://github.com/mod-harbour/mod_harbour.v2/actions
 
 #### Apache configuration
 
-Change these parameter in etc/apache2/mods-enabled/**mpm_event.conf** (**Only for Linux**)
-```php
-StartServers 1
-```
-
 Add these lines at the bottom of **httpd.conf**
 ```php
 <FilesMatch "\.(prg|hrb)$">
@@ -35,5 +30,10 @@ LoadModule mod_harbourV2_module /usr/lib/apache2/modules/mod_harbour.v2.so
 MH_LIBRARY /var/www/html/libmhapache.so
 MH_NVMS 10
 ```
+Change these parameter in etc/apache2/mods-enabled/**mpm_event.conf** (**Only for Linux**)
+```php
+StartServers 1
+```
+
 
 
