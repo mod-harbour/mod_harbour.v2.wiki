@@ -9,7 +9,7 @@ https://github.com/mod-harbour/mod_harbour.v2/actions
 
 #### Apache configuration
 
-Add these lines at the bottom of /etc/apache2/mods-enabled/**mpm_event.conf** 
+Change these parameter in etc/apache2/mods-enabled/**mpm_event.conf** (**Only for Linux**)
 ```php
 StartServers 1
 ```
