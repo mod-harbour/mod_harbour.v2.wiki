@@ -13,6 +13,6 @@
    * [**Prepro**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Prepro)
    * [**Sessions**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Sessions)
    * [**Code/Decode**](https://google.com.ar)
-   * [**Trace/Debug**](https://google.com.ar)
+   * [**Trace/Debug**](https://github.com/mod-harbour/mod_harbour.v2/wiki/Trace)
 
 ---
