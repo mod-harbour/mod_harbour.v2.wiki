@@ -1,10 +1,13 @@
 #### Where can i download the binaries ?
 
-* You can download the mod_harbour.v2 binaries from... 
+* You can download the mod_harbour.v2 binaries from actions page... 
 https://github.com/mod-harbour/mod_harbour.v2/actions
 
->1. Version Windows 32 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1857982073 
->2. Version Windows 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1857982073
+>1. Version V2 Windows 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1857982073 
+>2. Version V2 Ubuntu 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1770241697
+
+>3. Version V2.1 Windows 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1889446038
+>4. Version V2.1 Ubuntu 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1889444715
 
 * You can download harbour binaries/dependencies to build mod_harbour.v2 from...
 >1. https://github.com/diegofazio/harbour_binaries/tree/master/Linux -> Linux
