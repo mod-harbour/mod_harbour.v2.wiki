@@ -3,13 +3,6 @@
 * You can download the mod_harbour.v2 binaries from actions page... 
 https://github.com/mod-harbour/mod_harbour.v2/actions
 
-  >Version V2 Windows 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1857982073  
-  >Version V2 Ubuntu 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1770241697 
-
-
-  >Version V2.1 Windows 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1889446038  
-  >Version V2.1 Ubuntu 64 https://github.com/mod-harbour/mod_harbour.v2/actions/runs/1889444715
-
 * You can download harbour binaries/dependencies to build mod_harbour.v2 from...
   >1. https://github.com/diegofazio/harbour_binaries/tree/master/Linux -> Linux
   >2. https://github.com/diegofazio/harbour_binaries/tree/master/Windows -> Windows( check hbssl contrib [fix](https://github.com/mod-harbour/mod_harbour.v2/blob/b1c4b6a3ca77de71ff2b1596a591118527a06abd/.github/workflows/mod_harbour.v2.1_win64.yml#L21) )
