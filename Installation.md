@@ -4,9 +4,7 @@
 1. https://github.com/mod-harbour/mod_harbour.v2/actions
 
 * You can download mod_harbour.v2 latest stable version from the release page... 
-1. https://github.com/mod-harbour/mod_harbour.v2/releases/tag/v2.1.1
-1. https://github.com/mod-harbour/mod_harbour.v2/releases/tag/v2.0
-
+1. https://github.com/mod-harbour/mod_harbour.v2/releases
 
 * You can download harbour binaries/dependencies to build mod_harbour.v2 from...
 1. https://github.com/diegofazio/harbour_binaries/tree/master/Linux -> Linux
