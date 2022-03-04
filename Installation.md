@@ -1,4 +1,4 @@
-#### Where can i download the binaries ?
+### Where can I download the binaries ?
 
 * You can download mod_harbour.v2 with the latest updates( beta ) binaries from actions page( available for 90 days from build )... 
 1. https://github.com/mod-harbour/mod_harbour.v2/actions
@@ -10,7 +10,7 @@
 1. https://github.com/diegofazio/harbour_binaries/tree/master/Linux -> Linux
 1. https://github.com/diegofazio/harbour_binaries/tree/master/Windows -> Windows( check hbssl contrib [fix](https://github.com/mod-harbour/mod_harbour.v2/blob/b1c4b6a3ca77de71ff2b1596a591118527a06abd/.github/workflows/mod_harbour.v2.1_win64.yml#L21) )
 
-#### Apache configuration
+### Apache configuration
 
 Add these lines at the bottom of **httpd.conf**
 ```php
