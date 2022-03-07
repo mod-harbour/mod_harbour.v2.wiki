@@ -38,5 +38,7 @@ Returns it inside <script></script> tags
 #
 #### .view Files
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/testview1.view) |
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/testview2.view) |
 [**Demo**](http://mod-harbour.com/samples/testview1.view)
 
+#
