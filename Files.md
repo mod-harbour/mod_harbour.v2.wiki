@@ -36,3 +36,7 @@ Returns it inside <script></script> tags
 [**Demo**](http://mod-harbour.com/samples/view_js.prg)
 
 #
+#### .view Files
+[**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/testview1.view) |
+[**Demo**](http://mod-harbour.com/samples/testview1.view)
+
