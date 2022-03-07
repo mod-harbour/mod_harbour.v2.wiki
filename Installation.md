@@ -14,7 +14,7 @@
 
 Add these lines at the bottom of **httpd.conf**
 ```php
-<FilesMatch "\.(prg|hrb)$">
+<FilesMatch "\.(prg|hrb|view)$">
     SetHandler harbour
 </FilesMatch>
 ```
