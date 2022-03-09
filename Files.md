@@ -37,7 +37,8 @@ Returns it inside <script></script> tags
 
 #
 #### .view Files
-View files are like html files with hb prepro. We can send parameters via POST/GET which will be replaced if they are found inside the tags {{ ... }} and you can use the <?prg function. The {{ }} is preprocesse first. 
+View files are like html files with hb prepro. We can send parameters via POST/GET which will be replaced if they are found inside the tags {{ ... }} and you can use the <?prg prepro too. 
+Note: The {{ }} is preprocessed first. 
 
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/testview1.view) |
 [**Code example**](https://github.com/mod-harbour/mod_harbour.v2/blob/master/Samples/testview2.view) |
